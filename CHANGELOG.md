@@ -18,7 +18,7 @@ All notable changes to this project will be documented in this file.
 ### Fixed
 - Fixed REPL bug with multiple run sessions appending incorrectly
 - Ensured proper cleanup of temporary files after exit
-
+- In README.md ./src/main.py instead of ./src/c-repl.py
 ### Notes
 - No warranty provided; use at your own risk
 - Code licensed under GPL v3, documentation under FDL 1.3

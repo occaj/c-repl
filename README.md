@@ -29,7 +29,7 @@ It allows you to write and run **C code interactively**, compile it on the fly, 
 2. Clone or download the repository.
 3. Run the REPL with:
    ```bash
-   python3 src/c-repl.py
+   python3 src/main.py
    ```
 
 ---
